@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "enabled": false,
+  "id": "20261220-sample",
+  "title": "",
+  "body": "",
+  "linkLabel": "查看详情",
+  "linkUrl": "",
+  "popup": "once",
+  "minVersionCode": 0,
+  "maxVersionCode": 0,
+  "publishedAt": 0,
+  "expiresAt": 0
+}
