@@ -1,25 +1,20 @@
 {
- "version": "20261220",
- "publishedAt": 1797772058250,
- "notes": "接入 GitHub 更新源与公告功能",
- "minVersionCode": 58,
- "bundle": {
-  "url": "https://hf-mirror.com/Selene04/bread-subtitle-release/resolve/main/patch/patch-20261220.zip",
-  "urls": {
-   "hf-mirror": "https://hf-mirror.com/Selene04/bread-subtitle-release/resolve/main/patch/patch-20261220.zip",
-   "huggingface": "https://huggingface.co/Selene04/bread-subtitle-release/resolve/main/patch/patch-20261220.zip",
-   "gh-proxy": "https://gh-proxy.com/https://github.com/Emotion04/bread-subtitle-release/releases/download/v20261220/patch-20261220.zip",
-   "github": "https://github.com/Emotion04/bread-subtitle-release/releases/download/v20261220/patch-20261220.zip"
-  },
-  "size": 494252,
-  "sha256": "8524fb657cb39d1fe89667ec6f48e247301e8509f1f45323930fc94979741219"
- },
+ "version": "20261222",
+ "publishedAt": 1797939575998,
+ "notes": "修复 AI 识别在中短视频上中途报错的问题\n优化 AI 识别字幕行宽，减少结果页右侧空白\n后台任务队列入口常驻，历史页可查看当前识别与批量任务\n接入 GitHub 更新源与公告功能",
+ "minVersionCode": 59,
  "apk": {
-  "versionCode": 58,
-  "versionName": "0.5.1",
-  "url": "https://hf-mirror.com/Selene04/bread-subtitle-release/resolve/main/apk/subtitle-full-0.5.1-release.apk?v=58",
-  "sha256": "e1d0c989a112196e27ef565e685bbfaf63f043237b087b9ed82eb4ac89504575",
-  "size": 33316006,
-  "notes": "检查更新交互优化\nAI 识别及流式输出功能优化\n修复检查更新偶发失败问题"
+  "versionCode": 59,
+  "versionName": "0.5.2",
+  "url": "https://hf-mirror.com/Selene04/bread-subtitle-release/resolve/main/apk/subtitle-full-0.5.2-release.apk?v=59",
+  "urls": {
+   "hf-mirror": "https://hf-mirror.com/Selene04/bread-subtitle-release/resolve/main/apk/subtitle-full-0.5.2-release.apk?v=59",
+   "huggingface": "https://huggingface.co/Selene04/bread-subtitle-release/resolve/main/apk/subtitle-full-0.5.2-release.apk?v=59",
+   "gh-proxy": "https://gh-proxy.com/https://github.com/Emotion04/bread-subtitle-release/releases/download/v0.5.2/subtitle-full-0.5.2-release.apk?v=59",
+   "github": "https://github.com/Emotion04/bread-subtitle-release/releases/download/v0.5.2/subtitle-full-0.5.2-release.apk?v=59"
+  },
+  "sha256": "773fd975e102717cfb6cbffe84bfff7b1d809e8d760e2a30f5d6ada6748e3bd0",
+  "size": 33320107,
+  "notes": "修复 AI 识别在中短视频上中途报错的问题\n优化 AI 识别字幕行宽，减少结果页右侧空白\n后台任务队列入口常驻，历史页可查看当前识别与批量任务\n接入 GitHub 更新源与公告功能"
  }
 }
