@@ -3,6 +3,18 @@
   "entries": [
 
     {
+      "version": "0.5.2",
+      "versionCode": 59,
+      "date": "2026-12-22",
+      "title": "AI 识别与任务队列优化",
+      "items": [
+        { "type": "fix", "text": "修复 AI 识别在中短视频上中途报错的问题" },
+        { "type": "perf", "text": "优化 AI 识别字幕行宽，减少结果页右侧空白" },
+        { "type": "feat", "text": "后台任务队列入口常驻，历史页可查看当前识别与批量任务" },
+        { "type": "feat", "text": "接入 GitHub 更新源与公告功能" }
+      ]
+    },
+    {
       "version": "0.5.1",
       "versionCode": 58,
       "date": "2026-12-19",
