@@ -1,8 +1,19 @@
 {
  "version": "20261222",
- "publishedAt": 1797945393873,
- "notes": "修复 AI 识别在中短视频上中途报错的问题\n优化 AI 识别字幕行宽，减少结果页右侧空白\n后台任务队列入口常驻，历史页可查看当前识别与批量任务\n接入 GitHub 更新源与公告功能",
+ "publishedAt": 1797953821338,
+ "notes": "任务队列独立页面、顶栏图标与进度条优化",
  "minVersionCode": 60,
+ "bundle": {
+  "url": "https://hf-mirror.com/Selene04/bread-subtitle-release/resolve/main/patch/patch-20261222.zip",
+  "urls": {
+   "hf-mirror": "https://hf-mirror.com/Selene04/bread-subtitle-release/resolve/main/patch/patch-20261222.zip",
+   "huggingface": "https://huggingface.co/Selene04/bread-subtitle-release/resolve/main/patch/patch-20261222.zip",
+   "gh-proxy": "https://gh-proxy.com/https://github.com/Emotion04/bread-subtitle-release/releases/download/v20261222/patch-20261222.zip",
+   "github": "https://github.com/Emotion04/bread-subtitle-release/releases/download/v20261222/patch-20261222.zip"
+  },
+  "size": 497730,
+  "sha256": "92cf82baaaf5a00b8424f596419b941992d8d51e06f5f83a2132dab8c5237aaa"
+ },
  "apk": {
   "versionCode": 60,
   "versionName": "0.5.2",
